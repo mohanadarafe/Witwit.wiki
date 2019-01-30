@@ -1,6 +1,6 @@
 # Meeting Minutes - Meeting 2
 
-### ## Call to order
+### Call to order
 The second meeting of the Witwit project was held at Webster 4th floor on the 25th of January
 
 ### Attendees 
