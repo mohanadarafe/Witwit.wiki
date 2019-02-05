@@ -46,5 +46,5 @@ Start working at the profile and timeline (post, like, follow) for sprint 2
 
 ### Picture
 @12:48PM - 19/02/01
-
+https://docs.google.com/document/d/1s2idTI-B2Vmd0Qu-u6hyIAP_vjPsntxurVmksfnCXZo/edit?usp=sharing
 
