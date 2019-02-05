@@ -39,5 +39,5 @@ Adding picture option in Register section
 
 ### Picture
 @5:13PM - 19/02/04 
-
+https://docs.google.com/document/d/1rB3jNg6uU7qlCdQX9GV15DsPWIMTVJgwZ6XMDLuzPbc/edit?usp=sharing
 
