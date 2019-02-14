@@ -1,4 +1,5 @@
-# Week of January 13
+# Meeting Minutes - Meeting 1
+
 The first meeting of the Witwit project was held at Study Room Kenya on the 18th of January. 
 
 ### Attendees
