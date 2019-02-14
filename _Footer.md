@@ -1,0 +1,1 @@
+Wiki page contains every scrum meetings done by the team on a weekly bases which contains reports, task division and feedback of the project. Each page represent a week of the month which include the summary of the meetings done in that week.
