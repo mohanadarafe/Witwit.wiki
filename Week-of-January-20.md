@@ -1,4 +1,4 @@
-# Week of January 20
+# Meeting Minutes - Meeting 2
 
 ### Seperation of tasks
 We have come to agreement to deliver three main tasks for the first sprint: login page, register page & forgot my password page. In order to do so, three seperate teams worked on each page.
