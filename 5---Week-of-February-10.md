@@ -26,7 +26,7 @@ Refer to previous issues when working on a new ones;
 Adding manual test cases
 
 ### Task Division: 
-Get notifications for liked wits - Mohanad & Daphn2;
+Get notifications for liked wits - Mohanad & Daphné;
 Like wit of any user - Chris & Robert;
 Unfollow people - Alain & Robert;
 User profile - Hussain & Daphne;
