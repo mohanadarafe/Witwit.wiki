@@ -1,7 +1,7 @@
 # Meeting Minutes - Meeting 5
 
 ### Call to order
-The fifth meeting of the Witwit project was held at JMSB S2.428 on the of February
+The fifth meeting of the Witwit project was held at JMSB S2.428 on the 15th of February
 
 ### Attendees 
 Alain Job Uzarama Uwe;
