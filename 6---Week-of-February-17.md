@@ -1,7 +1,7 @@
 # Meeting Minutes - Meeting 6
 
 ### Call to order
-The sixth meeting of the Witwit project was held at JMSB S2.428 on the of February
+The sixth meeting of the Witwit project was held at JMSB S2.428 on the 22nd of February
 
 ### Attendees 
 Alain Job Uzarama Uwe;
