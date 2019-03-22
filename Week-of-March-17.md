@@ -1,10 +1,14 @@
+# Meeting minutes
 
+## Call to order
 
-Members Present:
+### Attendees
 * Mohanad
 * Daphné
 * Hambrsoom
 * Hussain
 * Caren
 * Bernard
-* Robertt
+* Robert
+
+### Reason of absence
