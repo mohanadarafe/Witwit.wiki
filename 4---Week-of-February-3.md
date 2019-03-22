@@ -1,7 +1,7 @@
 # Meeting Minutes - Meeting 4
 
 ### Call to order
-The forth meeting of the Witwit project was held at Reggies on the 4th of February
+The fourth meeting of the Witwit project was held at Reggies on the 4th of February
 
 ### Attendees 
 Alain Job Uzarama Uwe
