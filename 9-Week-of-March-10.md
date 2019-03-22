@@ -17,7 +17,7 @@ Robert Beaudenon
 
 
 ### Time
-   From 11:00AM to 12:00PM (1 hours)
+   From 11:00AM to 12:00PM (1 hour)
 
 ### User Story
 User should see their activities on their profile; 
