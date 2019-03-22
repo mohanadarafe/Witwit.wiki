@@ -13,7 +13,7 @@ The tenth meeting of the Witwit project was held at Webster Library 4th floor on
 * Christophe Bahenduzi
 * Dariush Noorzada
 
-### Time and location
+### Time
 From 11:30AM to 12:30 (1 hour)
 
 ### Report
