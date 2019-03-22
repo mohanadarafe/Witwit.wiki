@@ -1,14 +1,16 @@
-# Meeting minutes
+# Meeting minutes - Meeting 10
 
-## Call to order
+### Call to order
 
 ### Attendees
-* Mohanad
-* Daphné
-* Hambrsoom
-* Hussain
-* Caren
-* Bernard
-* Robert
+* Mohanad Arafe
+* Daphné Augier
+* Hambrsoom Baboyan
+* Hussain Witwit
+* Caren Rizk
+* Bernard Claveau
+* Robert Beaudenon
+* Christophe Bahenduzi
 
-### Reason of absence
+### Time and location
+From 11:30AM to at the Webster Library
