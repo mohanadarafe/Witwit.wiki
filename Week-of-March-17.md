@@ -12,6 +12,7 @@ The tenth meeting of the Witwit project was held at Webster Library 4th floor on
 * Robert Beaudenon
 * Christophe Bahenduzi
 * Dariush Noorzada
+* Alain Job Uzarama Uwe
 
 ### Time
 From 11:30AM to 12:30 (1 hour)
